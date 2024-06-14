@@ -1,7 +1,7 @@
 The following entries show the function of the controllers used in this project
 
 
-### AccountController(<a href="https://github.com/amplimindcc/backend/blob/main/src/main/kotlin/de/amplimind/codingchallenge/controller/AccountController.kt">Jump to code</a>)
+### AccountController(<a href="https://github.com/SrNski/backend/blob/main/src/main/kotlin/de/amplimind/codingchallenge/controller/AccountController.kt">Jump to code</a>)
 <details><summary>
 path: "/v1/account/request-password-change/{email}"
 </summary>
@@ -667,7 +667,7 @@ sequenceDiagram
 </details>
 
 
-### AuthController(<a href="https://github.com/amplimindcc/backend/blob/main/src/main/kotlin/de/amplimind/codingchallenge/controller/AuthController.kt">Jump to code</a>)
+### AuthController(<a href="https://github.com/SrNski/backend/blob/main/src/main/kotlin/de/amplimind/codingchallenge/controller/AuthController.kt">Jump to code</a>)
 
 <details><summary>
 path: "/v1/auth/login"
@@ -801,7 +801,7 @@ sequenceDiagram
 ```
 </details>
 
-### ProjectController(<a href="https://github.com/amplimindcc/backend/blob/main/src/main/kotlin/de/amplimind/codingchallenge/controller/ProjectController.kt">Jump to code</a>)
+### ProjectController(<a href="https://github.com/SrNski/backend/blob/main/src/main/kotlin/de/amplimind/codingchallenge/controller/ProjectController.kt">Jump to code</a>)
 
 <details><summary>
 path: "/v1/project/fetch"
@@ -860,7 +860,7 @@ sequenceDiagram
 ```
 </details>
 
-### SubmissionController(<a href="https://github.com/amplimindcc/backend/blob/main/src/main/kotlin/de/amplimind/codingchallenge/controller/SubmissionController.kt">Jump to code</a>)
+### SubmissionController(<a href="https://github.com/amplimindcc/SrNski/blob/main/src/main/kotlin/de/amplimind/codingchallenge/controller/SubmissionController.kt">Jump to code</a>)
 
 <details><summary>
 path: "/v1/submission/submit"
@@ -1011,7 +1011,7 @@ sequenceDiagram
 ```
 </details>
 
-### UserController(<a href="https://github.com/amplimindcc/backend/blob/main/src/main/kotlin/de/amplimind/codingchallenge/controller/UserController.kt">Jump to code</a>)
+### UserController(<a href="https://github.com/SrNski/backend/blob/main/src/main/kotlin/de/amplimind/codingchallenge/controller/UserController.kt">Jump to code</a>)
 
 <details><summary>
 path: "/v1/user/check-admin"
