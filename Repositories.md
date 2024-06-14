@@ -12,5 +12,5 @@ Notable information:-
 ### SubmissionRepository(<a href="https://github.com/SrNski/backend/blob/main/src/main/kotlin/de/amplimind/codingchallenge/repository/SubmissionRepository.kt">Jump to code</a>)
 Notable information
 
-### UserRepository(<a href="https://github.com/SrNski/backend/blob/main/src/main/kotlin/de/amplimind/codingchallenge/repository/UserRepository.kt">Jump to code</a>
+### UserRepository(<a href="https://github.com/SrNski/backend/blob/main/src/main/kotlin/de/amplimind/codingchallenge/repository/UserRepository.kt">Jump to code</a>)
 Notable information:-
