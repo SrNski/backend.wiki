@@ -860,7 +860,7 @@ sequenceDiagram
 ```
 </details>
 
-### SubmissionController(<a href="https://github.com/amplimindcc/SrNski/blob/main/src/main/kotlin/de/amplimind/codingchallenge/controller/SubmissionController.kt">Jump to code</a>)
+### SubmissionController(<a href="https://github.com/SrNski/backend/blob/main/src/main/kotlin/de/amplimind/codingchallenge/controller/SubmissionController.kt">Jump to code</a>)
 
 <details><summary>
 path: "/v1/submission/submit"
