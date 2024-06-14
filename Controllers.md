@@ -94,7 +94,7 @@ sequenceDiagram
 ```
 </details>
 
-### AdminController(<a href="https://github.com/amplimindcc/backend/blob/main/src/main/kotlin/de/amplimind/codingchallenge/controller/AdminController.kt">Jump to code</a>)
+### AdminController(<a href="https://github.com/SrNski/backend/blob/main/src/main/kotlin/de/amplimind/codingchallenge/controller/AdminController.kt">Jump to code</a>)
 
 
 <details><summary>
